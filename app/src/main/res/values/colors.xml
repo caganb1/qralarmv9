@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- "Deep Winter" palette — Soft Dieter Rams / Apple-esque -->
+    <color name="background">#F3F6F9</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="surface_light">#E8EDF2</color>
+
+    <color name="primary">#101E36</color>        <!-- Deep Winter navy -->
+    <color name="primary_dark">#0A1424</color>
+    <color name="accent">#A5C4D4</color>          <!-- soft winter-sky accent -->
+    <color name="accent_yellow">#E85D04</color>   <!-- highlight / orange -->
+    <color name="accent_mint">#1E5E3A</color>     <!-- deep winter green -->
+
+    <color name="text_primary">#1A2536</color>
+    <color name="text_secondary">#8A9AAD</color>
+    <color name="text_on_primary">#FFFFFF</color>
+    <color name="text_on_accent">#101E36</color>
+
+    <color name="danger">#E85D04</color>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#101E36</color>
+    <color name="divider">#E1E7EC</color>
+
+    <color name="wheel_selection_pastel">#E8EEF4</color>
+
+    <!-- Apple-style switch, scaled to iOS dimensions -->
+    <color name="switch_on_track">#1E5E3A</color>
+    <color name="switch_off_track">#D1D9E0</color>
+    <color name="switch_thumb">#FFFFFF</color>
+    <color name="switch_thumb_stroke">#D9D9DE</color>
+
+    <!-- Weekly chart bars, Deep Winter hues -->
+    <color name="chart_bar_fast">#1E5E3A</color>
+    <color name="chart_bar_mid">#A5C4D4</color>
+    <color name="chart_bar_slow">#E85D04</color>
+    <color name="chart_grid">#E8EDF2</color>
+
+    <!-- iOS-Settings style pastel badge circles for Saved QR list -->
+    <color name="badge_pastel_blue">#A5C4D4</color>
+    <color name="badge_pastel_green">#9FC9AE</color>
+    <color name="badge_pastel_orange">#F2B488</color>
+</resources>

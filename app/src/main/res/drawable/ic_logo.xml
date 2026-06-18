@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+
+    <!-- Background -->
+    <path
+        android:fillColor="#F3F6F9"
+        android:pathData="M44,0 L156,0 A44,44 0,0,1 200,44 L200,156 A44,44 0,0,1 156,200 L44,200 A44,44 0,0,1 0,156 L0,44 A44,44 0,0,1 44,0 Z"/>
+
+    <!-- Main Circle: r=50, stroke=20, centered at 100,100 -->
+    <path
+        android:strokeColor="#101E36"
+        android:strokeWidth="20"
+        android:pathData="M100,50 A50,50 0,1,1 99.99,50 Z"/>
+
+    <!-- Akrep (Hour Hand): stroke=8 -->
+    <path
+        android:strokeColor="#101E36"
+        android:strokeWidth="8"
+        android:strokeLineCap="round"
+        android:pathData="M100,100 L100,73"/>
+
+    <!-- Yelkovan (Minute Hand): stroke=8, offset start to mask round cap under pin -->
+    <path
+        android:strokeColor="#101E36"
+        android:strokeWidth="8"
+        android:strokeLineCap="round"
+        android:pathData="M103.35,102.19 L126,117"/>
+
+    <!-- Center Pin: r=4, matches 8px hand stroke exactly, zero bulge -->
+    <path
+        android:fillColor="#101E36"
+        android:pathData="M100,96 A4,4 0,1,1 99.99,96 Z"/>
+
+    <!-- Q Tail Base Fill: width 16, embraces inner radius 40px -->
+    <path
+        android:fillColor="#A5C4D4"
+        android:pathData="M122.06,133.37 A40,40 0,0,0 133.37,122.06 L148.66,137.34 L137.34,148.66 Z"/>
+
+    <!-- Q Tail Hook: stroke=16, A14,14 curve -->
+    <path
+        android:strokeColor="#A5C4D4"
+        android:strokeWidth="16"
+        android:strokeLineCap="round"
+        android:pathData="M143,143 A14,14 0,0,0 162.80,123.20"/>
+
+</vector>

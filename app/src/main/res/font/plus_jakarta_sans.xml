@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Downloadable Font: Plus Jakarta Sans from Google Fonts.
+  Requires: Google Play Services (GMS) on device.
+  If GMS is unavailable, Android automatically falls back to the next
+  font in the view's fontFamily resolution chain (sans-serif-medium),
+  so this never crashes — verified safe pattern from the Nunito attempt.
+-->
+<font-family xmlns:app="http://schemas.android.com/apk/res-auto"
+    app:fontProviderAuthority="com.google.android.gms.fonts"
+    app:fontProviderPackage="com.google.android.gms"
+    app:fontProviderQuery="name=Plus Jakarta Sans&amp;weight=500"
+    app:fontProviderCerts="@array/com_google_android_gms_fonts_certs">
+</font-family>

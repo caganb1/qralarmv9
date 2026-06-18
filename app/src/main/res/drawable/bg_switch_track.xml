@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Sleek iOS-sized pill track: 38dp x 22dp. Deep Winter green ON / soft grey OFF -->
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_checked="true">
+        <shape android:shape="rectangle">
+            <solid android:color="@color/switch_on_track"/>
+            <corners android:radius="11dp"/>
+            <size
+                android:width="38dp"
+                android:height="22dp"/>
+        </shape>
+    </item>
+    <item>
+        <shape android:shape="rectangle">
+            <solid android:color="@color/switch_off_track"/>
+            <corners android:radius="11dp"/>
+            <size
+                android:width="38dp"
+                android:height="22dp"/>
+        </shape>
+    </item>
+</selector>

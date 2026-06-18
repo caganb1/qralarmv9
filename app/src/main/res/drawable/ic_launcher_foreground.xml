@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Deep Winter brand mark, scaled and centered into the 108x108 adaptive icon
+     safe zone (logo content lives in the inner ~66dp circle per Android spec). -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+
+    <!-- Main Circle: r=50, stroke=20, centered at 100,100 -->
+    <path
+        android:strokeColor="#101E36"
+        android:strokeWidth="20"
+        android:pathData="M100,50 A50,50 0,1,1 99.99,50 Z"/>
+
+    <!-- Akrep (Hour Hand) -->
+    <path
+        android:strokeColor="#101E36"
+        android:strokeWidth="8"
+        android:strokeLineCap="round"
+        android:pathData="M100,100 L100,73"/>
+
+    <!-- Yelkovan (Minute Hand) -->
+    <path
+        android:strokeColor="#101E36"
+        android:strokeWidth="8"
+        android:strokeLineCap="round"
+        android:pathData="M103.35,102.19 L126,117"/>
+
+    <!-- Center Pin -->
+    <path
+        android:fillColor="#101E36"
+        android:pathData="M100,96 A4,4 0,1,1 99.99,96 Z"/>
+
+    <!-- Q Tail Base Fill -->
+    <path
+        android:fillColor="#A5C4D4"
+        android:pathData="M122.06,133.37 A40,40 0,0,0 133.37,122.06 L148.66,137.34 L137.34,148.66 Z"/>
+
+    <!-- Q Tail Hook -->
+    <path
+        android:strokeColor="#A5C4D4"
+        android:strokeWidth="16"
+        android:strokeLineCap="round"
+        android:pathData="M143,143 A14,14 0,0,0 162.80,123.20"/>
+
+</vector>
